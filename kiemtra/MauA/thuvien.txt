@@ -1,0 +1,6 @@
+/usr/include/stdc-predef.h
+/usr/include/stdint.h
+/usr/include/stdbit.h
+/usr/include/stdio.h
+/usr/include/stdlib.h
+/usr/include/stdio_ext.h

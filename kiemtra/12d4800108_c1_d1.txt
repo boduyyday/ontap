@@ -1,0 +1,11 @@
+find /usr/include -maxdepth 1 -type f -name "std*.h" 2>/dev/null > MauA/thuvien.txt
+umask 027
+cat > MauA/baomat.txt <<EOF
+ln -s baomat.txt MauA/lienket
+readlink -f MauA/lienket
+gcc -Wall MauA/canbac.c -o MauA/canbac -lm
+./MauA/canbac 2
+echo $?
+./MauA/canbac
+echo $?
+file MauA/canbac
